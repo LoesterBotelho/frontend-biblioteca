@@ -1,0 +1,25 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
+
+.card {
+  border-radius: 0.85rem;
+}
+
+.hero {
+  background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+  padding: 3rem;
+}
+
+@media (min-width: 992px) {
+  .hero .display-6 { font-size: 2rem; }
+}
